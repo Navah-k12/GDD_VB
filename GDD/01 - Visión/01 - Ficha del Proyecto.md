@@ -12,9 +12,9 @@ Esta ficha identifica el proyecto de forma rápida. Debe permitir que alguien qu
 | **Nombre clave** | <!-- Identificador interno si existe --> |
 | **Versión del GDD** | 0.1.0 |
 | **Estado del proyecto** | Concepto / Preproducción / Producción / Pruebas / Publicado |
-| **Equipo** | <!-- Integrantes --> |
+| **Equipo** | Bryan Navarrete,  Eduardo Gamboa |
 | **Responsable del proyecto** | <!-- Persona responsable --> |
-| **Fecha de inicio** | <!-- AAAA-MM-DD --> |
+| **Fecha de inicio** | 26/11/2026 |
 | **Última actualización** | <!-- AAAA-MM-DD --> |
 | **Repositorio** | <!-- Enlace --> |
 
