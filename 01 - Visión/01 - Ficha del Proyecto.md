@@ -41,7 +41,7 @@ Principal: móviles (Android e iOS), con publicación en tiendas. Secundaria: PC
 4. **Competitivo, llamado "Reyes de las Canchas":** partidas por red contra personas de otros países, con clasificación.
 5. **Multijugador de 4 humanos (futuro):** cuatro humanos forman las dos parejas, sin importar el género de los personajes.
 
-El orden de implementación de Casual y Reyes de las Canchas, y sus reglas de clasificación, están pendientes de definir.
+Multijugador es el primer modo de red que se construye, y sirve para probar la conexión y la sincronización antes de añadir desconocidos. El orden de Casual y Reyes de las Canchas, y sus reglas de clasificación, están pendientes de definir.
 
 Fuera del alcance inicial (futuro): cambiar de personaje durante el partido.
 
