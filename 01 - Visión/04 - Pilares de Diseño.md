@@ -23,7 +23,7 @@ Jugar en pareja es la base: tu compañero, sea IA o (a futuro) otro humano, impo
 **¿Cómo se refleja en el juego?**
 - El compañero IA cubre su zona, recibe, pasa y deja jugar al humano, en vez de perseguir el balón.
 - Cada punto se juega en secuencia de 3 toques con el compañero; se premia la coordinación.
-- Todos los modos (Offline, Reta, Reta de 4) usan las mismas reglas y comandos: humano, IA y jugador remoto emiten los mismos.
+- Todos los modos (Offline, Multijugador, Multijugador de 4) usan las mismas reglas y comandos: humano, IA y jugador remoto emiten los mismos.
 - Una característica que solo funcione en 1v1 se descarta.
 
 ## Pilar 3 — Tú eres el personaje que controlas
@@ -60,7 +60,7 @@ Antes de incorporar una característica importante, preguntar:
 - ¿Se juega bien con los pulgares en una pantalla táctil horizontal?
 - ¿Mantiene el rendimiento mínimo en un móvil de gama media?
 - ¿Da ventaja competitiva a quien paga? Si sí, se descarta.
-- ¿Respeta el orden Offline → Reta → Reta de 4?
+- ¿Respeta el orden Offline → Multijugador → Multijugador de 4?
 - ¿Es más oficial sin perder jugabilidad? Si no, gana la jugabilidad.
 
 > [!warning] Evitar

@@ -34,7 +34,7 @@ Un voleibol de playa lo más oficial posible en reglas, físicas y animaciones, 
 2. Un personaje controlado por jugador, con **compañero IA**.
 3. **Cámara en tercera persona** que sigue al personaje controlado.
 4. Personajes y caras 3D con estilo a medio camino entre realista y estilizado.
-5. Dos modos: **Offline** (contra la IA) y **Reta** (retar a un amigo, cada uno con su teléfono). A futuro, Reta de 4 humanos.
+5. Dos modos: **Offline** (contra la IA) y **Multijugador** (retar a un amigo, cada uno con su teléfono). A futuro, Multijugador de 4 humanos.
 6. **Cosméticos y efectos** sin ventaja competitiva: animaciones especiales, bailes (emotes) y aspecto, vendidos en tienda y en pase de temporada.
 
 ## Diferenciadores
@@ -52,7 +52,7 @@ Un voleibol de playa lo más oficial posible en reglas, físicas y animaciones, 
 - No es una simulación pura: donde lo oficial estropee la jugabilidad o el rendimiento móvil, se prioriza lo jugable.
 - No es pay-to-win: nada que se compre altera física, estadísticas, velocidad, alcance ni IA.
 - No es un proyecto académico: se publica en tiendas.
-- Fuera del alcance inicial: cambio de personaje durante el partido y Reta de 4 humanos.
+- Fuera del alcance inicial: cambio de personaje durante el partido y Multijugador de 4 humanos.
 - Sin modo carrera ni gestión de equipos en la primera versión.
 - Sin loot boxes aleatorias.
 - Anuncios (sin decidir): si se incluyen, van fuera del partido y nunca interrumpen un punto.

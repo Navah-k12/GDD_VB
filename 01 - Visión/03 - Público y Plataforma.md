@@ -27,13 +27,13 @@ Ninguno; las reglas se enseñan en el juego.
 | Resolución objetivo | Pendiente |
 | Relación de aspecto | Horizontal (landscape) |
 | Rendimiento objetivo | 30 FPS mínimo en gama media, 60 FPS deseable. Se mide en el prototipo |
-| Conexión requerida | No en Offline. Sí en Reta |
+| Conexión requerida | No en Offline. Sí en Multijugador |
 
 ## Restricciones de plataforma
 
 - "Todos los dispositivos móviles" cubre hardware muy variable: URP, presupuesto de polígonos bajo y ajustes de calidad por dispositivo. Tensión con el realismo: se recortan efectos, no rendimiento.
 - Entrada táctil en horizontal: pocos controles, sin precisión fina, pulgares sobre los bordes.
-- Reta funciona entre dos teléfonos, cada jugador en el suyo: requiere conexión, servicio de emparejamiento y sincronización. No se añade antes de terminar el modo Offline.
+- Multijugador funciona entre dos teléfonos, cada jugador en el suyo: requiere conexión, servicio de emparejamiento y sincronización. No se añade antes de terminar el modo Offline.
 - **Riesgo de tiendas:** clasificación por edad, política de privacidad y compras dentro de la app son requisitos para publicar. Están como tareas en la [[01 - Ficha del Proyecto]]. Se mantiene +13; chat o anuncios podrían cambiar la clasificación.
 - **Riesgo de anuncios:** si se incluyen, requieren declarar datos de publicidad y pueden elevar la clasificación por edad. Irían fuera del partido.
 
