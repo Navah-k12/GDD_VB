@@ -43,7 +43,7 @@ Principal: móviles (Android e iOS), con publicación en tiendas. Secundaria: PC
 
 Multijugador es el primer modo de red que se construye, y sirve para probar la conexión y la sincronización antes de añadir desconocidos. El orden de Casual y Reyes de las Canchas, y sus reglas de clasificación, están pendientes de definir.
 
-Fuera del alcance inicial (futuro): cambiar de personaje durante el partido.
+Fuera del alcance inicial (futuro): cambiar de personaje durante el partido, y escalar el juego a voleibol de sala 2v2 y a más variantes (formato y tamaño de equipo por definir).
 
 **Perspectiva:**  
 3D, [[04 - Perspectivas y Cámaras#Tercera persona|tercera persona]] con [[04 - Perspectivas y Cámaras#Cámara dinámica|cámara dinámica]] que sigue al personaje controlado. Pantalla horizontal.
@@ -80,7 +80,7 @@ Sin fecha de entrega por ahora. Hitos, en orden:
 2. **Multijugador:** un humano con su compañero IA contra un amigo con su compañero IA, cada uno en su teléfono.
 3. **Casual y Reyes de las Canchas:** partidas por red contra jugadores de otros países, sin y con clasificación.
 4. **Publicación:** cumplir los requisitos de Google Play y App Store y lanzar con cosméticos.
-5. **Futuro:** Multijugador de 4 humanos y cambio de personaje durante el partido.
+5. **Futuro:** Multijugador de 4 humanos, cambio de personaje durante el partido, voleibol de sala 2v2 y más variantes.
 
 ## Tareas pendientes de producción y cumplimiento
 

@@ -23,7 +23,7 @@ Ninguno; las reglas se enseñan en el juego.
 |---|---|
 | Plataforma principal | Móviles Android e iOS. Ver [[03 - Plataformas y Consolas]] |
 | Plataformas secundarias | PC (después), con teclado/mando por el mismo Input System |
-| Método de entrada | Pantalla táctil (principal); teclado / mando (PC) |
+| Método de entrada | Pantalla táctil (principal): joystick a la izquierda y botones a la derecha, con opción en ajustes para invertir (zurdos); teclado / mando (PC) |
 | Resolución objetivo | Pendiente |
 | Relación de aspecto | Horizontal (landscape) |
 | Rendimiento objetivo | 30 FPS mínimo en gama media, 60 FPS deseable. Se mide en el prototipo |

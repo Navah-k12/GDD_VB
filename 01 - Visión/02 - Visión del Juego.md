@@ -48,12 +48,13 @@ Un voleibol de playa lo más oficial posible en reglas, físicas y animaciones, 
 
 > Esta sección es especialmente importante para evitar que el proyecto crezca sin control.
 
-- No es voleibol de sala ni otro deporte: solo playa.
+- Alcance inicial: solo voleibol de playa 2v2. Después se escala a voleibol de sala 2v2 y a más variantes (por definir). No es otro deporte.
 - No es una simulación pura: donde lo oficial estropee la jugabilidad o el rendimiento móvil, se prioriza lo jugable.
 - No es pay-to-win: nada que se compre altera física, estadísticas, velocidad, alcance ni IA.
 - No es un proyecto académico: se publica en tiendas.
 - Fuera del alcance inicial: cambio de personaje durante el partido y Multijugador de 4 humanos.
 - Sin modo carrera ni gestión de equipos en la primera versión.
+- Fuera del alcance inicial: voleibol de sala y otros tamaños de equipo. El código debe permitirlo (ver [[04 - Pilares de Diseño]]).
 - Sin loot boxes aleatorias.
 - Anuncios (sin decidir): si se incluyen, van fuera del partido y nunca interrumpen un punto.
 

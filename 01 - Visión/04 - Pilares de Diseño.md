@@ -13,6 +13,7 @@ Físicas, animaciones y reglas lo más oficiales posible, hasta donde no estrope
 - Reglas oficiales de voleibol de playa aplicadas con rigor: 3 toques por lado, saque y rotación, balón dentro/fuera. La excepción es el set a 15 puntos con 2 de diferencia, que se prueba por ahora.
 - Animaciones de recibo, colocación, salto y remate basadas en el movimiento real; los golpes se anticipan visualmente.
 - Física del balón determinista y barata en móvil: trayectorias creíbles, sin simulación pesada.
+- Las reglas y el tamaño de equipo (playa 2v2 ahora; sala y más variantes después) son datos configurables, no valores fijos en el código, para escalar sin reescribir.
 - Si lo oficial entorpece el control táctil, gana lo jugable. Si un efecto realista baja del rendimiento mínimo, se recorta el efecto.
 
 ## Pilar 2 — El 2v2 es de equipo
@@ -34,7 +35,8 @@ El jugador se identifica con un personaje concreto en tercera persona.
 **¿Cómo se refleja en el juego?**
 - La cámara sigue al personaje controlado.
 - Personajes y caras 3D con estilo a medio camino entre realista y estilizado, lo bastante expresivos para verse bien en pantalla pequeña. Presentaciones enfocadas al jugador controlado.
-- Controles táctiles horizontales pocos y claros (mover, saltar, golpear); sin barras de potencia ni dirección.
+- Controles táctiles horizontales: joystick a la izquierda para moverse y botones a la derecha. En ajustes se puede invertir la disposición (zurdos u otras preferencias).
+- Al sonar el silbato, el jugador tiene 8 segundos para sacar. Al sacar, los controles cambian para adaptarse a los tipos de saque del voleibol.
 - Todos los personajes comparten el mismo rig humanoide, de modo que cambiar un modelo sea cambiar una referencia. Las parejas pueden formarse sin importar el género de los personajes.
 - Bailes (emotes) y celebraciones refuerzan la identidad del personaje.
 
