@@ -36,8 +36,8 @@ Principal: móviles (Android e iOS), con publicación en tiendas. Secundaria: PC
 **Modo de juego:**  
 [[05 - Modos de Juego#Competitivo|Competitivo]] por equipos, 2v2. Todos los modos son por parejas; cada jugador humano se acompaña de un compañero IA. Modos, en orden de implementación:
 1. **Offline:** el jugador y su compañero IA contra un equipo de IA.
-2. **Multijugador:** un jugador con su compañero IA reta a un amigo con su compañero IA; cada quien juega desde su propio teléfono, por red. Ver [[05 - Modos de Juego#Multijugador en línea|Multijugador en línea]].
-3. **Multijugador de 4 humanos (futuro):** cuatro humanos forman las dos parejas, sin importar el género de los personajes.
+2. **Reta:** un jugador con su compañero IA reta a un amigo con su compañero IA; cada quien juega desde su propio teléfono, por red. Ver [[05 - Modos de Juego#Multijugador en línea|Multijugador en línea]].
+3. **Reta de 4 humanos (futuro):** cuatro humanos forman las dos parejas, sin importar el género de los personajes.
 
 Fuera del alcance inicial (futuro): cambiar de personaje durante el partido.
 
@@ -45,7 +45,7 @@ Fuera del alcance inicial (futuro): cambiar de personaje durante el partido.
 3D, [[04 - Perspectivas y Cámaras#Tercera persona|tercera persona]] con [[04 - Perspectivas y Cámaras#Cámara dinámica|cámara dinámica]] que sigue al personaje controlado. Pantalla horizontal.
 
 **Clasificaciones y etiquetas adicionales:**  
-[[06 - Clasificaciones y Etiquetas|Competitivo]], Offline, Multijugador (red), +13.
+[[06 - Clasificaciones y Etiquetas|Competitivo]], Offline, Reta (red), +13.
 
 **Tecnología principal:**  
 Unity (URP), C#. Nuevo Input System (touch y teclado/mando).
@@ -73,9 +73,9 @@ Court Kings es un juego de voleibol de playa 3D, 2v2 y lo más fiel posible al d
 
 Sin fecha de entrega por ahora. Hitos, en orden:
 1. **Núcleo:** set a 15 puntos con 2 de diferencia, jugable en móvil, jugador + compañero IA contra equipo IA, con las reglas aplicadas (puntos, saque, rotación, 3 toques, balón fuera).
-2. **Multijugador:** un humano con su compañero IA contra otro humano con su compañero IA, cada uno en su teléfono.
+2. **Reta:** un humano con su compañero IA contra otro humano con su compañero IA, cada uno en su teléfono.
 3. **Publicación:** cumplir los requisitos de Google Play y App Store y lanzar con cosméticos.
-4. **Futuro:** Multijugador de 4 humanos y cambio de personaje durante el partido.
+4. **Futuro:** Reta de 4 humanos y cambio de personaje durante el partido.
 
 ## Tareas pendientes de producción y cumplimiento
 
@@ -90,7 +90,7 @@ Hay que ejecutarlas antes de publicar. Pasarlas al [[04 - Backlog del Proyecto]]
 - **Tiendas:** un rechazo o una clasificación de edad superior a +13 por privacidad, compras o anuncios obligaría a rediseñar.
 - **Realismo contra rendimiento:** realismo en físicas, animaciones y reglas en "todos los dispositivos móviles" puede no caber en gama baja. Ver [[04 - Pilares de Diseño]].
 - **Anuncios:** si se incluyen, afectan la clasificación por edad y la privacidad. Aún no es una decisión tomada.
-- **Multijugador por red:** requiere servidor o servicio de emparejamiento y sincronización entre dos teléfonos; es el mayor riesgo técnico del proyecto.
+- **Reta por red:** requiere servidor o servicio de emparejamiento y sincronización entre dos teléfonos; es el mayor riesgo técnico del proyecto.
 
 
 > **Navegación:** [[00 - Índice]] · ← [[00 - Índice]] · [[02 - Visión del Juego]] →
