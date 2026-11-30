@@ -8,51 +8,54 @@ Aquí se define la **idea central** del videojuego. Esta sección funciona como 
 
 **El videojuego trata sobre:**
 
-> Explica la fantasía principal que el jugador debe experimentar.
+> Vivir un partido de voleibol de playa realista como un jugador concreto: lo controlas en tercera persona, coordinas con tu compañero y ganas el set con jugadas de equipo.
 
 ## Experiencia deseada
 
-Completa:
-
-- **Quiero que el jugador se sienta:** 
-- **Quiero que el jugador piense:** 
-- **Quiero que el jugador haga:** 
-- **Quiero que el jugador recuerde:** 
+- **Quiero que el jugador se sienta:** dentro del partido, con un cuerpo con peso: el recibo, el salto y el remate se ven y se sienten creíbles, pero responden bien al toque.
+- **Quiero que el jugador piense:** dónde colocar el balón y cuándo ir por él o dejárselo a su compañero.
+- **Quiero que el jugador haga:** posicionarse, recibir, colocar y rematar en la secuencia de 3 toques.
+- **Quiero que el jugador recuerde:** pendiente.
 
 ## Fantasía del jugador
 
 > [!question] Pregunta clave
 > ¿Qué fantasía estamos permitiendo cumplir al jugador?
 
-Ejemplos:
-- Sentirse como un explorador.
-- Sentirse como un estratega.
-- Sentirse como un superviviente.
-- Sentirse como un héroe.
+Ser un jugador de playa en pareja: tu personaje, tu cara y tu presentación en 3D, y ganar el punto con una jugada coordinada (recibo → colocación → remate).
 
 ## Propuesta de valor
 
-¿Por qué alguien querría jugar este videojuego?
+Un voleibol de playa lo más oficial posible en reglas, físicas y animaciones, adaptado a móvil: partidos cortos, con compañero IA, retando a amigos desde tu teléfono y con personajes personalizables solo en lo estético.
 
 ## Características principales
 
-Lista las características que definen la experiencia.
-
-1. 
-2. 
-3. 
-4. 
-5. 
+1. Partidos de voleibol de playa **2v2** en 3D, con reglas, físicas y animaciones lo más oficiales posible sin perder jugabilidad. Set a 15 puntos con 2 de diferencia (valor de prueba).
+2. Un personaje controlado por jugador, con **compañero IA**.
+3. **Cámara en tercera persona** que sigue al personaje controlado.
+4. Personajes y caras 3D con estilo a medio camino entre realista y estilizado.
+5. Dos modos: **Offline** (contra la IA) y **Reta** (retar a un amigo, cada uno con su teléfono). A futuro, Reta de 4 humanos.
+6. **Cosméticos y efectos** sin ventaja competitiva: animaciones especiales, bailes (emotes) y aspecto, vendidos en tienda y en pase de temporada.
 
 ## Diferenciadores
 
-¿Qué hace que este videojuego sea reconocible frente a otros del mismo género?
+- Realismo equilibrado con jugabilidad en un voleibol de playa para móvil.
+- Compañero IA que juega en equipo, no solo persigue el balón.
+- Personajes y caras 3D como parte de la identidad.
+- Monetización justa: solo cosméticos, nunca ventaja competitiva.
 
 ## Límites del concepto
 
-¿Qué cosas **NO** es este videojuego?
-
 > Esta sección es especialmente importante para evitar que el proyecto crezca sin control.
+
+- No es voleibol de sala ni otro deporte: solo playa.
+- No es una simulación pura: donde lo oficial estropee la jugabilidad o el rendimiento móvil, se prioriza lo jugable.
+- No es pay-to-win: nada que se compre altera física, estadísticas, velocidad, alcance ni IA.
+- No es un proyecto académico: se publica en tiendas.
+- Fuera del alcance inicial: cambio de personaje durante el partido y Reta de 4 humanos.
+- Sin modo carrera ni gestión de equipos en la primera versión.
+- Sin loot boxes aleatorias.
+- Anuncios (sin decidir): si se incluyen, van fuera del partido y nunca interrumpen un punto.
 
 
 > **Navegación:** [[00 - Índice]] · ← [[01 - Ficha del Proyecto]] · [[03 - Público y Plataforma]] →

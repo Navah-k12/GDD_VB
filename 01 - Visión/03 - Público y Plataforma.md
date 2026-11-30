@@ -6,40 +6,48 @@ Define para quién se diseña el videojuego y dónde se jugará. Las decisiones 
 
 ## Público objetivo
 
-**Edad aproximada:**
+**Edad aproximada:** +13 años.
 
 **Experiencia esperada:**  
-> Casual, intermedia, avanzada.
+Casual a intermedia.
 
-**Intereses relevantes:**
+**Intereses relevantes:**  
+Deportes, voleibol, jugar con amigos, personalización de personajes.
 
-**Conocimientos previos necesarios:**
+**Conocimientos previos necesarios:**  
+Ninguno; las reglas se enseñan en el juego.
 
 ## Plataforma
 
 | Elemento | Decisión |
 |---|---|
-| Plataforma principal | |
-| Plataformas secundarias | |
-| Método de entrada | Teclado / Mouse / Control / Pantalla táctil |
-| Resolución objetivo | |
-| Relación de aspecto | |
-| Rendimiento objetivo | FPS |
-| Conexión requerida | Sí / No |
+| Plataforma principal | Móviles Android e iOS. Ver [[03 - Plataformas y Consolas]] |
+| Plataformas secundarias | PC (después), con teclado/mando por el mismo Input System |
+| Método de entrada | Pantalla táctil (principal); teclado / mando (PC) |
+| Resolución objetivo | Pendiente |
+| Relación de aspecto | Horizontal (landscape) |
+| Rendimiento objetivo | 30 FPS mínimo en gama media, 60 FPS deseable. Se mide en el prototipo |
+| Conexión requerida | No en Offline. Sí en Reta |
 
 ## Restricciones de plataforma
 
-Documenta limitaciones de hardware, controles, memoria, almacenamiento, distribución o conectividad.
+- "Todos los dispositivos móviles" cubre hardware muy variable: URP, presupuesto de polígonos bajo y ajustes de calidad por dispositivo. Tensión con el realismo: se recortan efectos, no rendimiento.
+- Entrada táctil en horizontal: pocos controles, sin precisión fina, pulgares sobre los bordes.
+- Reta funciona entre dos teléfonos, cada jugador en el suyo: requiere conexión, servicio de emparejamiento y sincronización. No se añade antes de terminar el modo Offline.
+- **Riesgo de tiendas:** clasificación por edad, política de privacidad y compras dentro de la app son requisitos para publicar. Están como tareas en la [[01 - Ficha del Proyecto]]. Se mantiene +13; chat o anuncios podrían cambiar la clasificación.
+- **Riesgo de anuncios:** si se incluyen, requieren declarar datos de publicidad y pueden elevar la clasificación por edad. Irían fuera del partido.
 
 ## Sesión de juego
 
-**Duración esperada de una sesión:**
+**Duración esperada de una sesión:**  
+Un set a 15 puntos, de 5 a 10 minutos aproximadamente. Se mide en el prototipo.
 
-**Duración total estimada del juego:**
+**Duración total estimada del juego:**  
+Pendiente.
 
 ## Modelo de distribución
 
-> Gratuito, pago único, educativo, prototipo académico, etc.
+Publicación en tiendas (Google Play y App Store). Ingresos: venta de cosméticos, pase de temporada y, posiblemente, anuncios (sin decidir). Descarga gratuita. Prohibido vender ventaja competitiva; el pase de temporada solo da contenido estético.
 
 ## Consideraciones
 
