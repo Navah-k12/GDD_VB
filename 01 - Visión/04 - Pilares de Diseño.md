@@ -48,7 +48,7 @@ Todo lo que se vende es estético; ningún pago cambia el resultado de un punto.
 **¿Cómo se refleja en el juego?**
 - Solo se venden cosméticos, efectos, animaciones especiales y bailes, y el pase de temporada solo da contenido estético. Estadísticas, física e IA son idénticas para todos.
 - Los cosméticos no alteran el *hitbox*, el alcance, la velocidad ni la visibilidad del balón.
-- Si hay anuncios (sin decidir), nunca interrumpen un punto ni el partido.
+- Sin anuncios: nada interrumpe un punto ni el partido.
 - Sin loot boxes aleatorias.
 
 ## Reglas de decisión

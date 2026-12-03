@@ -6,17 +6,17 @@ Esta ficha identifica el proyecto de forma rápida. Debe permitir que alguien qu
 
 ## Información general
 
-| Campo | Información |
-|---|---|
-| **Nombre del proyecto** | Court Kings (provisional) |
-| **Nombre clave** | Volleyball |
-| **Versión del GDD** | 0.1.0 |
-| **Estado del proyecto** | Concepto |
-| **Equipo** | Bryan Navarrete (diseño y código), Eduardo Gamboa (música y audio) |
-| **Responsable del proyecto** | Bryan Navarrete |
-| **Fecha de inicio** | 26/11/2026 |
-| **Última actualización** | 2026-11-30 |
-| **Repositorio** | Pendiente (se define al crear el proyecto de Unity) |
+| Campo                        | Información                                                        |
+| ---------------------------- | ------------------------------------------------------------------ |
+| **Nombre del proyecto**      | Court Kings (provisional)                                          |
+| **Nombre clave**             | Volleyball                                                         |
+| **Versión del GDD**          | 0.1.0                                                              |
+| **Estado del proyecto**      | Concepto                                                           |
+| **Equipo**                   | Bryan Navarrete (diseño y código), Eduardo Gamboa (música y audio) |
+| **Responsable del proyecto** | Bryan Navarrete                                                    |
+| **Fecha de inicio**          | 26/11/2026                                                         |
+| **Última actualización**     | 2026-11-30                                                         |
+| **Repositorio**              | Pendiente (se define al crear el proyecto de Unity)                |
 
 Responsables de QA y arte: pendiente.
 
@@ -86,15 +86,15 @@ Sin fecha de entrega por ahora. Hitos, en orden:
 
 Hay que ejecutarlas antes de publicar. Pasarlas al [[04 - Backlog del Proyecto]].
 - Clasificación por edad en Google Play (IARC) y App Store; objetivo: mantener +13.
-- Política de privacidad y declaración de datos recogidos (cuentas, red, anuncios si los hay).
+- Política de privacidad y declaración de datos recogidos (cuentas, red).
 - Configurar compras dentro de la app (cosméticos y pase de temporada) según las reglas de cada tienda.
 - Cuentas de desarrollador de Google Play y App Store (coste y titular: pendiente).
 
 ## Riesgos
 
-- **Tiendas:** un rechazo o una clasificación de edad superior a +13 por privacidad, compras o anuncios obligaría a rediseñar.
+- **Tiendas:** un rechazo o una clasificación de edad superior a +13 por privacidad o compras obligaría a rediseñar.
 - **Realismo contra rendimiento:** realismo en físicas, animaciones y reglas en "todos los dispositivos móviles" puede no caber en gama baja. Ver [[04 - Pilares de Diseño]].
-- **Anuncios:** si se incluyen, afectan la clasificación por edad y la privacidad. Aún no es una decisión tomada.
+- **Anuncios:** descartados (decidido 2026-12-02); el juego no tendrá anuncios.
 - **Juego por red:** Multijugador, Casual y Reyes de las Canchas requieren servidor, emparejamiento y sincronización entre teléfonos; es el mayor riesgo técnico del proyecto.
 - **Jugar contra desconocidos:** Casual y Reyes de las Canchas exponen a jugadores +13 a otros jugadores. Afectan la clasificación por edad, la privacidad, la moderación (nombres, comunicación) y requieren sistema anti-trampas y clasificación justa.
 

@@ -56,7 +56,7 @@ Un voleibol de playa lo más oficial posible en reglas, físicas y animaciones, 
 - Sin modo carrera ni gestión de equipos en la primera versión.
 - Fuera del alcance inicial: voleibol de sala y otros tamaños de equipo. El código debe permitirlo (ver [[04 - Pilares de Diseño]]).
 - Sin loot boxes aleatorias.
-- Anuncios (sin decidir): si se incluyen, van fuera del partido y nunca interrumpen un punto.
+- Sin anuncios (decidido): el juego no muestra publicidad.
 
 
 > **Navegación:** [[00 - Índice]] · ← [[01 - Ficha del Proyecto]] · [[03 - Público y Plataforma]] →

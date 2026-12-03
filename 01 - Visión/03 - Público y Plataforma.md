@@ -34,8 +34,8 @@ Ninguno; las reglas se enseñan en el juego.
 - "Todos los dispositivos móviles" cubre hardware muy variable: URP, presupuesto de polígonos bajo y ajustes de calidad por dispositivo. Tensión con el realismo: se recortan efectos, no rendimiento.
 - Entrada táctil en horizontal: pocos controles, sin precisión fina, pulgares sobre los bordes.
 - Multijugador, Casual y Reyes de las Canchas funcionan entre teléfonos, cada jugador en el suyo: requieren conexión, emparejamiento y sincronización. Los dos últimos añaden jugadores de otros países, clasificación, moderación y anti-trampas. Nada de red se añade antes de terminar el modo Offline.
-- **Riesgo de tiendas:** clasificación por edad, política de privacidad y compras dentro de la app son requisitos para publicar. Están como tareas en la [[01 - Ficha del Proyecto]]. Se mantiene +13; chat o anuncios podrían cambiar la clasificación.
-- **Riesgo de anuncios:** si se incluyen, requieren declarar datos de publicidad y pueden elevar la clasificación por edad. Irían fuera del partido.
+- **Riesgo de tiendas:** clasificación por edad, política de privacidad y compras dentro de la app son requisitos para publicar. Están como tareas en la [[01 - Ficha del Proyecto]]. Se mantiene +13; el chat podría cambiar la clasificación.
+- **Sin anuncios** (decidido 2026-12-02): no hay que declarar datos de publicidad.
 
 ## Sesión de juego
 
@@ -47,7 +47,7 @@ Pendiente.
 
 ## Modelo de distribución
 
-Publicación en tiendas (Google Play y App Store). Ingresos: venta de cosméticos, pase de temporada y, posiblemente, anuncios (sin decidir). Descarga gratuita. Prohibido vender ventaja competitiva; el pase de temporada solo da contenido estético.
+Publicación en tiendas (Google Play y App Store). Ingresos: venta de cosméticos y pase de temporada, sin anuncios. Descarga gratuita. Prohibido vender ventaja competitiva; el pase de temporada solo da contenido estético.
 
 ## Consideraciones
 

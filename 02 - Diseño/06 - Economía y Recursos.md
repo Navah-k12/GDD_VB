@@ -4,7 +4,7 @@
 
 Documenta cualquier recurso cuantificable: dinero, vida, energía, munición, experiencia, materiales, tiempo, puntos, etc.
 
-> Datos del usuario: se venden cosméticos, emotes/bailes y animaciones especiales; hay pase de temporada; **habrá una moneda del juego** (se gana jugando y se compra; nombre y cantidades: PENDIENTE). **Anuncios: no entran en las primeras versiones de prueba** (decidido); su inclusión posterior no está decidida. **Nunca ventaja competitiva; sin loot boxes aleatorias** (aprobado). Todo lo demás, incluidos precios y cantidades, es provisional o PENDIENTE.
+> Datos del usuario: se venden cosméticos, emotes/bailes y animaciones especiales; hay pase de temporada; **habrá una moneda del juego** (se gana jugando y se compra; nombre y cantidades: PENDIENTE). **Sin anuncios: el juego no tendrá publicidad** (decidido 2026-12-02). **Nunca ventaja competitiva; sin loot boxes aleatorias** (aprobado). Todo lo demás, incluidos precios y cantidades, es provisional o PENDIENTE.
 
 ## Recursos
 
@@ -33,7 +33,7 @@ Documenta cualquier recurso cuantificable: dinero, vida, energía, munición, ex
 - Recompensas de niveles del pase (cosméticos, emotes, animaciones; moneda del juego: PENDIENTE).
 - Compra de cosméticos o de moneda con dinero real (según tienda; configuración de compras PENDIENTE).
 - La moneda del juego se gana jugando y por niveles del pase, y también se compra; solo sirve para cosméticos (cantidades: PENDIENTE hasta que exista la tienda).
-- Anuncios: **no en las primeras versiones de prueba** (decidido). Posteriormente: sin decidir.
+- Anuncios: **no habrá** (decidido 2026-12-02).
 
 **Sumideros:**
 - Comprar cosméticos, emotes y animaciones en la tienda (con moneda del juego o dinero real; qué se paga con qué: PENDIENTE).
@@ -45,7 +45,7 @@ Documenta cualquier recurso cuantificable: dinero, vida, energía, munición, ex
 1. **Nada que se compre altera física, estadísticas, velocidad, alcance, hitbox, visibilidad del balón ni IA.** Los cosméticos de balón, red o cancha no deben cambiar la visibilidad (se prueba con una lista de verificación antes de publicar cada cosmético).
 2. **Sin loot boxes ni objetos aleatorios de pago** (aprobado).
 3. **Sin recompensas de partido que dependan de pagar.** Pagar no acelera la subida de rango; el XP de pase sí podría tener un impulso opcional (PENDIENTE; recomendación: no vender impulsos de XP en la primera versión).
-4. **Anuncios:** no existen en las primeras versiones de prueba (decidido). Si se incluyen más adelante (sin decidir), solo fuera del partido y nunca interrumpen un punto, un saque ni un cambio de lado (AGENTS.md); su decisión afectará a la clasificación por edad +13 y a la privacidad.
+4. **Anuncios:** el juego no tendrá anuncios (decidido 2026-12-02). Los ingresos vienen solo de cosméticos y del pase de temporada. Además simplifica la clasificación por edad +13 y la privacidad: no se recogen datos de publicidad.
 5. Los cosméticos son de la cuenta, no del dispositivo: requiere cuenta (Multijugador se puede jugar como invitado, sin guardar compras entre dispositivos). Los emotes solo se pueden usar fuera del rally.
 6. Precios de tienda, cantidades de XP, número de niveles del pase, duración de la temporada y valores de la moneda del juego: PENDIENTE; se guardan como datos (ScriptableObjects o configuración remota), no en el código.
 7. Compras: según las reglas de Google Play y App Store (ver tareas en [[01 - Ficha del Proyecto]]).
