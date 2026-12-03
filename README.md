@@ -1,6 +1,6 @@
 ## Autoría
 
-**Ing. Luis Fernando Villafaña Rejón**
+****
 
 Creación y desarrollo de esta guía integral de GDD en español para la documentación y desarrollo de proyectos de videojuegos.
 
